@@ -6,9 +6,9 @@ Globsim weeks with three differing directories. The **source directory** is what
 
 # Credentials directory
 Contains credentials files with login information, see directory examples/. 
-.ecmwfapirc (ERA-Interim)
-.merrarc (MERRA2)
-.jra55rc (JRA-55)
+    .ecmwfapirc (ERA-Interim)
+    .merrarc (MERRA2)
+    .jra55rc (JRA-55)
 
 # Target directory
 
