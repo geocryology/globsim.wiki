@@ -4,14 +4,14 @@ Globsim helps you to download reanalysis data from ERA-Interim, MERRA2, and JRA-
 # Directories and files
 Globsim weeks with three differing directories. The **source directory** is what is contained in this GitHub repository (default: ~/src/globsim). The **credentials directory** is where your login credential files for the differing reanalyses are found (default: ~/.). The **data directory** is the location to which data is downloaded and where processed data is found.
 
-# Credentials directory
+## Credentials directory
 Contains credentials files with login information, see directory examples/. 
 
      .ecmwfapirc  (ERA-Interim credentials)
      .merrarc     (MERRA2 credentials)
      .jra55rc     (JRA-55 credentials)
 
-# Data directory
+## Data directory
 
      project_a/              (base directory)
      project_a/jra-55/       (JRA-55 data)
@@ -19,7 +19,7 @@ Contains credentials files with login information, see directory examples/.
      project_a/merra2/       (MERRA 2 data)
      project_a/par/          (parameter files for data download and interpolation)
 
-# Download parameter file
+## Download parameter file
 
      # This is an example of a Globsim download parameter file
      # Use extension like this: 'project_a.globsim_download'
@@ -48,7 +48,7 @@ Contains credentials files with login information, see directory examples/.
      # variables to download [CF Standard Name Table]
      variables = [air_temperature, relative_humidity, precipitation_amount, downwelling_longwave_flux_in_air, downwelling_shortwave_flux_in_air, downwelling_shortwave_flux_in_air_assuming_clear_sky, wind_from_direction, wind_speed]
 
-# Interpolation parameter file
+## Interpolation parameter file
 
      # This is an example of a Globsim interpolation parameter file
      # Use extension like this: 'my_stations.globsim_interpolate'
