@@ -21,7 +21,8 @@ Contains credentials files with login information, see directory examples/.
 
 # Download parameter file
 
-     # This is an example download file.
+     # This is an example of a Globsim download parameter file
+     # Use extension like this: 'project_a.globsim_download'
 
      # logistics
      data_directory = /home/stgruber/storage/project_a/
@@ -49,6 +50,8 @@ Contains credentials files with login information, see directory examples/.
 
 # Interpolation parameter file
 
-
-
-
+     # This is an example of a Globsim interpolation parameter file
+     # Use extension like this: 'my_stations.globsim_interpolate'
+     station_name, longitude_dd, latitude_dd, elevation_m 
+     yellowknife_airport,-114.44234, 62.46720, 207
+     Ekati_airport, -110.60804, 64.70591, 461
