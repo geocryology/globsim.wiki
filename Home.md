@@ -1,17 +1,5 @@
-Welcome to the globsim wiki!
+# Globsim wiki!
+This page provides high-level information that is required as an entry point to using Globsim. All python code is documented with comment and (doxypyppy?). The sub-directory examples/ contains examples of relevant control files.
 
-## Getting ready for downloading from ECMWF
-- get login and profile
-	
-Content of $HOME/.ecmwfapirc	
-{
-    "url"   : "https://api.ecmwf.int/v1",
-    "key"   : "936e4e7940fa0d658b612d8c63042e34",
-    "email" : "XiaojingQuan@cunet.carleton.ca"
-}
-
-## Downloading ERA_Interim data from ECMWF
--Contributed codes for downloading data at one sample location (Ottawa)
- 
- Ottawa.py
- ERA_Interim.py
+## Directories and files
+Globsim weeks with three differing directories. The **source directory** is what is contained in this GitHub repository (default: ~/src/globsim). The **credentials directory** is where your login credential files for the differing reanalyses are found (default: ~/.). The **target directory** is the location to which data is downloaded and where processed data is found.   
