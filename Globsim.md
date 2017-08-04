@@ -54,4 +54,4 @@ Contains credentials files with login information, see directory examples/.
      # Use extension like this: 'my_stations.globsim_interpolate'
      station_name, longitude_dd, latitude_dd, elevation_m 
      yellowknife_airport,-114.44234, 62.46720, 207
-     Ekati_airport, -110.60804, 64.70591, 461
+     ekati_airport, -110.60804, 64.70591, 461
