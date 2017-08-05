@@ -46,12 +46,10 @@ Contains credentials files with login information, see directory examples/.
      end = 2015/0702)
 
      # variables to download [CF Standard Name Table]
-     variables = [air_temperature, relative_humidity, precipitation_amount, downwelling_longwave_flux_in_air, downwelling_shortwave_flux_in_air, downwelling_shortwave_flux_in_air_assuming_clear_sky, wind_from_direction, wind_speed]
+     variables = air_temperature, relative_humidity, precipitation_amount, downwelling_longwave_flux_in_air, downwelling_shortwave_flux_in_air, downwelling_shortwave_flux_in_air_assuming_clear_sky, wind_from_direction, wind_speed
 
 ## Interpolation parameter file
-
-     # This is an example of a Globsim interpolation parameter file
-     # Use extension like this: 'my_stations.globsim_interpolate'
+This is an example of a Globsim interpolation parameter file. Use extension like this: 'my_stations.globsim_interpolate'
      station_name, longitude_dd, latitude_dd, elevation_m 
      yellowknife_airport,-114.44234, 62.46720, 207
      ekati_airport, -110.60804, 64.70591, 461
