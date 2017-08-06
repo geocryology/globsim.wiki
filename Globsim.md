@@ -25,7 +25,7 @@ Contains credentials files with login information, see directory examples/.
      # Use extension like this: 'project_a.globsim_download'
 
      # logistics
-     project_directory = /home/stgruber/storage/project_a/
+     project_directory = /home/sgruber/src/globsim/examples/
      credentials_directory = ~/.
 
      # chunk size for splitting files and download [days]
@@ -42,8 +42,8 @@ Contains credentials files with login information, see directory examples/.
      ele_max = 2000
 
      # time slice [YYYY/MM/DD]
-     beg = 2015/07/01
-     end = 2015/07/02
+     beg = 1980/01/01
+     end = 1980/01/03
 
      # variables to download [CF Standard Name Table]
      variables = air_temperature, relative_humidity, precipitation_amount, downwelling_longwave_flux_in_air, downwelling_shortwave_flux_in_air, downwelling_shortwave_flux_in_air_assuming_clear_sky, wind_from_direction, wind_speed
@@ -52,11 +52,11 @@ Contains credentials files with login information, see directory examples/.
 This is an example of a Globsim interpolation parameter file. It defines the project directory to be used, the desired time slice and the desired variables for interpolation. Use extension like this: 'my_stations.globsim_interpolate'
 
      # logistics
-     project_directory = /home/stgruber/storage/project_a/
+     project_directory = /home/sgruber/src/globsim/examples/
 
      # time slice [YYYY/MM/DD]
-     beg = 2015/07/01
-     end = 2015/07/02
+     beg = 1980/01/01
+     end = 1980/01/02
 
      # variables to download [CF Standard Name Table]
      variables = air_temperature, relative_humidity, precipitation_amount, downwelling_longwave_flux_in_air, downwelling_shortwave_flux_in_air, downwelling_shortwave_flux_in_air_assuming_clear_sky, wind_from_direction, wind_speed
