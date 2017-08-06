@@ -43,14 +43,27 @@ Contains credentials files with login information, see directory examples/.
 
      # time slice [YYYY/MM/DD]
      beg = 2015/07/01
-     end = 2015/0702)
+     end = 2015/07/02
 
      # variables to download [CF Standard Name Table]
      variables = air_temperature, relative_humidity, precipitation_amount, downwelling_longwave_flux_in_air, downwelling_shortwave_flux_in_air, downwelling_shortwave_flux_in_air_assuming_clear_sky, wind_from_direction, wind_speed
 
 ## Interpolation parameter file
-This is an example of a Globsim interpolation parameter file. Use extension like this: 'my_stations.globsim_interpolate'
+This is an example of a Globsim interpolation parameter file. It defines the project directory to be used, the desired time slice and the desired variables for interpolation. Use extension like this: 'my_stations.globsim_interpolate'
 
-     station_name, longitude_dd, latitude_dd, elevation_m 
-     yellowknife_airport,-114.44234, 62.46720, 207
-     ekati_airport, -110.60804, 64.70591, 461
+     # logistics
+     project_directory = /home/stgruber/storage/project_a/
+
+     # time slice [YYYY/MM/DD]
+     beg = 2015/07/01
+     end = 2015/07/02
+
+     # variables to download [CF Standard Name Table]
+     variables = air_temperature, relative_humidity, precipitation_amount, downwelling_longwave_flux_in_air, downwelling_shortwave_flux_in_air, downwelling_shortwave_flux_in_air_assuming_clear_sky, wind_from_direction, wind_speed
+
+## Station list for interpolation
+This is an example of a Globsim station list file. The resulting netCDF file will use the station numbers as identifiers. Use extension like this: 'my_stations.csv'
+
+     station_number, station_name, longitude_dd, latitude_dd, elevation_m 
+     1, yellowknife_airport, -114.44234, 62.46720, 207
+     2, ekati_airport, -110.60804, 64.70591, 461
