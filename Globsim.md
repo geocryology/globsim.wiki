@@ -14,10 +14,11 @@ Contains credentials files with login information, see directory examples/.
 ## Project directory
 
      project_a/              (project directory)
+     project_a/par/          (parameter files for data download and interpolation)
      project_a/jra-55/       (JRA-55 data)
      project_a/eraint/       (ERA-Interim data)
      project_a/merra2/       (MERRA 2 data)
-     project_a/par/          (parameter files for data download and interpolation)
+     project_a/station/      (data interpolated to stations)
 
 ## Download parameter file
 
