@@ -54,6 +54,8 @@ This is an example of a Globsim interpolation parameter file. It defines the pro
 
      # logistics
      project_directory = /home/sgruber/src/globsim/examples/
+     station_list = mylist.csv    # where station metadata is found (lat, lon, ele)
+     list_name = mylist           # a name to identify generated files
 
      # time slice [YYYY/MM/DD]
      beg = 1980/01/01
@@ -68,3 +70,13 @@ This is an example of a Globsim station list file. The resulting netCDF file wil
      station_number, station_name, longitude_dd, latitude_dd, elevation_m 
      1, yellowknife_airport, -114.44234, 62.46720, 207
      2, ekati_airport, -110.60804, 64.70591, 461
+
+## Scaling parameter file
+This is an example of a Globsim scaling parameter file. It defines the project directory to be used and the processing kernels that define what variables are generated in which way. Use extension like this: 'my_stations.globsim_scale'
+
+     # logistics
+     project_directory = /home/sgruber/src/globsim/examples/
+     output_directory = /home/sgruber/src/globsim/examples/station
+
+     # processing kernels to be used
+     kernels = ERA_AIRT_pl, ERA_AIRT_sur, ERA_AIRT_redcapp
