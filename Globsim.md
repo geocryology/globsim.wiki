@@ -1,6 +1,17 @@
 # About
 Globsim helps you to download reanalysis data from ERA-Interim, MERRA2, and JRA-55 for a target area and to interpolate it to point time series for individual locations (here called 'stations'). This is intended to replace or supplement meteorological observations in remote areas. This page provides high-level information that is required as an entry point to using Globsim. All python code is documented with comment and (doxypypy?). The sub-directory examples/ contains examples of relevant control files.
 
+# Running it
+Always use the Virtual Machine (VM). Get the software using git.
+
+The example on git runs with:
+
+    from globsim import *
+    GlobsimDownload('/home/sgruber/src/globsim/examples/par/examples.globsim_download')
+    GlobsimInterpolateStation('/home/sgruber/src/globsim/examples/par/examples.globsim_interpolate')
+
+
+
 # Directories and files
 Globsim weeks with three differing directories. The **source directory** is what is contained in this GitHub repository (default: ~/src/globsim). The **credentials directory** is where your login credential files for the differing reanalyses are found (default: ~/.). The **project directory** is the location to which data is downloaded and where processed data is found. The project directory is subdivided by re-analysis type and by the type of derived product.
 
