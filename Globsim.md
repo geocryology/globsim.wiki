@@ -1,6 +1,11 @@
 # About
 Globsim helps you to download reanalysis data from ERA-Interim, MERRA2, and JRA-55 for a target area and to interpolate it to point time series for individual locations (here called 'stations'). This is intended to replace or supplement meteorological observations in remote areas. This page provides high-level information that is required as an entry point to using Globsim. All python code is documented with comment and (doxypypy?). The sub-directory examples/ contains examples of relevant control files.
 
+# Dependencies
+## NCO 
+https://github.com/nco/pynco
+http://nco.sourceforge.net
+
 # Running it
 Always use the Virtual Machine (VM). Get the software using git.
 
