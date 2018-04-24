@@ -3,8 +3,10 @@ Globsim helps you to download reanalysis data from ERA-Interim, MERRA2, and JRA-
 
 # Dependencies
 ## NCO 
-https://github.com/nco/pynco
-http://nco.sourceforge.net
+
+NCO (netCDF Operator): http://nco.sourceforge.net
+
+Python bindings: https://github.com/nco/pynco
 
 # Running it
 Always use the Virtual Machine (VM). Get the software using git.
