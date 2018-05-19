@@ -75,6 +75,11 @@ This is an example of a Globsim interpolation parameter file. It defines the pro
      station_list = mylist.csv    # where station metadata is found (lat, lon, ele)
      list_name = mylist           # a name to identify generated files
 
+     # How many time steps to interpolate at once? This helps memory management.
+     # Keep small for large area files and small memory computer, make larger to get 
+     # speed on big machines and when working with small area files.
+     chunk_size = 20000
+
      # time slice [YYYY/MM/DD]
      beg = 1980/01/01
      end = 1980/01/02
