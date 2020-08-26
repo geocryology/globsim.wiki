@@ -15,5 +15,5 @@ Each feature branch receives it's own self-describing title, and should be merge
 
 Example: adding toposcale scaling methods to globsim.
 
-<img width="985" alt="Screen Shot 2020-08-26 at 8 07 33 AM" src="https://user-images.githubusercontent.com/59845773/91301627-3b473880-e773-11ea-9619-893bf57f19b1.png">
+<img width="922" alt="Screen Shot 2020-08-26 at 8 08 58 AM" src="https://user-images.githubusercontent.com/59845773/91301745-6c276d80-e773-11ea-8806-038b661df49b.png">
 
