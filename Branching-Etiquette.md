@@ -12,7 +12,7 @@ Git allows users to create changes and add features to a developing work separat
 ## Feature Branching
 Going forward, we will aim to follow the GitLab Feature Branching method. This decentralized branching method allows for changes to be made separate from the `master`, then merged. 
 
-Each feature branch receives it's own self-describing title, and should be merged upon completion. It's important to minimize the amount of time spent on a feature before merging back into the `master` branch. [Merge conflicts] (https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-merge-conflicts) are difficult to solve once they arise, and can impede productivity. 
+Each feature branch receives it's own self-describing title, and should be merged upon completion. It's important to minimize the amount of time spent on a feature before merging back into the `master` branch. [Merge conflicts](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-merge-conflicts) are difficult to solve once they arise, and can impede productivity. 
 
 Example: adding toposcale scaling methods to globsim.
 
