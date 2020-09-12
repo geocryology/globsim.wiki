@@ -1,5 +1,5 @@
 # Branching Etiquette 
-As more users engage with [geocryology] (https://github.com/geocryology) model development, it's important to maintain best practices to maximize productivity in our group workflow. This page will propose a branching etiquette to follow and will serve as a forum for future discussion on the topic. 
+As more users engage with [geocryology](https://github.com/geocryology) model development, it's important to maintain best practices to maximize productivity in our group workflow. This page will propose a branching etiquette to follow and will serve as a forum for future discussion on the topic. 
 
 This template was developed using a [GitLab Resource](https://learn.gitlab.com/version-control/branching-strategies).
 
