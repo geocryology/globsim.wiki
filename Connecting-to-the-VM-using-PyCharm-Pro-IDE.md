@@ -5,10 +5,14 @@
     - A `GitHub` account 
     - `PyCharm Pro` downloaded on your computer - [you can find it here](https://www.jetbrains.com/pycharm/download/)
 
+
+
 # Set up a private SSH key. 
 - If you set up an SSH key to pair to the VM, you should already have it saved somewhere in `/root` or `/home`
 - Use these online resources to configure a private ssh key on a [Mac](https://secure.vexxhost.com/billing/index.php/knowledgebase/171/How-can-I-generate-SSH-keys-on-Mac-OS-X.html) or [Windows](https://docs.joyent.com/public-cloud/getting-started/ssh-keys/generating-an-ssh-key-manually/manually-generating-your-ssh-key-in-windows)
 - Personally, I keep mine saved in `/Users/hannahmacdonell/.ssh/id_rsa`. You will need this file path later. 
+
+
 
 # Settings in PyCharm Pro
 ## VM Configuration 
@@ -38,6 +42,8 @@ Press `^N` or select the `+` sign to add an SSH configuration. The details inclu
 ![Mappings](./wiki_images/mappings2.png)
 
 
+
+
 # Cloning GitHub Projects
 Connecting to GitHub:
 - Go to `Preferences > Version Control > GitHub` and press `^N` or select the `+` sign to add your GitHub credentials. 
@@ -49,6 +55,8 @@ Some tips:
  so they aren't uploaded to the GitHub repository (I have made this mistake and it sucks to fix)
  
 _Tip: To see files leading with a ".", press `CTRL+SHIFT+'.'`_
+
+
 
 
 # Other neat tools 
