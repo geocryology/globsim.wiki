@@ -1,28 +1,26 @@
-
-
-## VM Connection   
+# VM Connection   
 - Ensure you have the following: 
     - A VM account set up with Nick. He will supply important information such as the correct `host`, and
      `username` required in a later step. 
     - A `GitHub` account 
-    - `PyCharm Pro` downloaded on your computer: [PycharmPro](https://www.jetbrains.com/pycharm/download/)
+    - `PyCharm Pro` downloaded on your computer - [you can find it here](https://www.jetbrains.com/pycharm/download/)
 
-##Set up a private SSH key. 
-- If you set up an SSH key to pair to the VM, you should already have it saved somewhere in `root` or `home`
+# Set up a private SSH key. 
+- If you set up an SSH key to pair to the VM, you should already have it saved somewhere in `/root` or `/home`
 - Use these online resources to configure a private ssh key on a [Mac](https://secure.vexxhost.com/billing/index.php/knowledgebase/171/How-can-I-generate-SSH-keys-on-Mac-OS-X.html) or [Windows](https://docs.joyent.com/public-cloud/getting-started/ssh-keys/generating-an-ssh-key-manually/manually-generating-your-ssh-key-in-windows)
 - Personally, I keep mine saved in `/Users/hannahmacdonell/.ssh/id_rsa`. You will need this file path later. 
 
-##Settings in PyCharm Pro
-### VM Configuration 
+# Settings in PyCharm Pro
+## VM Configuration 
 
-You can set up your VM connection through `preferences > tools > SSH Configurations`. 
+You can set up your VM connection through `Preferences > Tools > SSH Configurations`. 
 Press `^N` or select the `+` sign to add an SSH configuration. The details included in the screenshot below are
  unique to my account and system. You will need to alter the username, password, and Private key file file path. 
 
+![VM_config](./wiki_images/VM_config.png)
 
 
-
-### Remote directory mappings
+## Remote directory mappings
 
 `Preferences > Build, Execution and Deployment > Deployment` you will either see the SSH configuration (as in the
  image blow), or you can press `^N` or select the `+` sign to add an SSH configuration. You will want to select the
@@ -40,18 +38,7 @@ Press `^N` or select the `+` sign to add an SSH configuration. The details inclu
 ![Mappings](./wiki_images/mappings2.png)
 
 
-
-### Neat tools 
-
-
-- Go to the Toolbar and select `Tools > Deployment > Browse Remote Host` to see the virtual machine contents. 
-![Browsing the Remote Host](./wiki_images/browse_remote.png)
-
-
-- To upload projects, right click the file and select `Deployment > VM Repository`
-![Uploading](./wiki_images/upload.png)
-
-##Cloning GitHub Projects
+# Cloning GitHub Projects
 Connecting to GitHub:
 - Go to `Preferences > Version Control > GitHub` and press `^N` or select the `+` sign to add your GitHub credentials. 
 
@@ -64,4 +51,11 @@ Some tips:
 _Tip: To see files leading with a ".", press `CTRL+SHIFT+'.'`_
 
 
+# Other neat tools 
+
+- Go to the Toolbar and select `Tools > Deployment > Browse Remote Host` to see the virtual machine contents. 
+![Browsing the Remote Host](./wiki_images/browse_remote.png)
+
+- To upload projects, right click the file and select `Deployment > VM Repository`
+![Uploading](./wiki_images/upload.png)
 
