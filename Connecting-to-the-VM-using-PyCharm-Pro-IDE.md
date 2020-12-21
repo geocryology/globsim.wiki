@@ -53,9 +53,13 @@ _Tip: To see files leading with a ".", press `CTRL+SHIFT+'.'`_
 
 # Other neat tools 
 
-- Go to the Toolbar and select `Tools > Deployment > Browse Remote Host` to see the virtual machine contents. 
+
+### Go to the Toolbar and select `Tools > Deployment > Browse Remote Host` to see the virtual machine contents. 
+
 ![Browsing the Remote Host](./wiki_images/browse_remote.png)
 
-- To upload projects, right click the file and select `Deployment > VM Repository`
+
+### To upload projects, right click the file and select `Deployment > VM Repository`
+
 ![Uploading](./wiki_images/upload.png)
 
