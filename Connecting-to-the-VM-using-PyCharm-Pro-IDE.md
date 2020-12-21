@@ -57,6 +57,11 @@ Some tips:
 _Tip: To see files leading with a ".", press `CTRL+SHIFT+'.'`_
 
 
+# Connecting to the VM through Terminal 
+
+- To connect to the VM,  you can run the command `ssh YOUR-USR@206.12.93.23 -i FILE-PATH-TO-SSH`
+- You can also connect automatically through PyCharm by selecting `Tools > Start SSH Session...` from the toolbar. 
+- Once you've either cloned the github repository from the VM, or uploaded your own local version, you will want to configure your environment by running `bash conda_globsim.sh` with the `conda_globsim.sh` and `environment.yml` files.
 
 
 # Other neat tools 
