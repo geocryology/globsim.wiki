@@ -29,7 +29,7 @@ Press `^N` or select the `+` sign to add an SSH configuration. The details inclu
   yellow `SFTP` option. The SSH configuration you'd like to select should already be an option from the previous step. 
   Root Path should be `/home/your-usr-name`
   
-![Deployment](./mappings.png)
+![Deployment](./wiki_images/mappings.png)
 
 
 `Preferences > Build, Execution and Deployment > Deployment > Mappings` will allow you to configure filepath mappings
@@ -37,7 +37,7 @@ Press `^N` or select the `+` sign to add an SSH configuration. The details inclu
   blank. 
  I find it useful to have a project files mapping (for downloads) and a to connect my globsim directories. 
 
-![Mappings](./mappings2.png)
+![Mappings](./wiki_images/mappings2.png)
 
 
 
@@ -45,11 +45,11 @@ Press `^N` or select the `+` sign to add an SSH configuration. The details inclu
 
 
 - Go to the Toolbar and select `Tools > Deployment > Browse Remote Host` to see the virtual machine contents. 
-![Browsing the Remote Host](./browse_remote.png)
+![Browsing the Remote Host](./wiki_images/browse_remote.png)
 
 
 - To upload projects, right click the file and select `Deployment > VM Repository`
-![Uploading](./upload.png)
+![Uploading](./wiki_images/upload.png)
 
 ##Cloning GitHub Projects
 Connecting to GitHub:
