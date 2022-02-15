@@ -61,3 +61,7 @@ def constant_extrapolation(all_data):
     return(all_data)
     
 ```
+
+
+A slightly faster solution could do something like this: https://stackoverflow.com/questions/41190852/most-efficient-way-to-forward-fill-nan-values-in-numpy-array
+
