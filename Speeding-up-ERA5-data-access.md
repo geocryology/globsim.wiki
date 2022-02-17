@@ -1,0 +1,8 @@
+ideas:
+* globsim makes serial requests, but on the API, you can submit and queue multiple files
+* best practice is 1 month at a time for hourly data
+* can we do some of the processing on the [CDS toolbox](https://cds.climate.copernicus.eu/toolbox/doc/index.html)?
+* 
+
+reference:
+* [There were a bunch of docuumented delays in getting data from ERA5-complete](https://confluence.ecmwf.int/pages/viewpage.action?pageId=143050283)
