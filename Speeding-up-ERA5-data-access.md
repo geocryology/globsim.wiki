@@ -5,4 +5,5 @@ ideas:
 * 
 
 reference:
-* [There were a bunch of docuumented delays in getting data from ERA5-complete](https://confluence.ecmwf.int/pages/viewpage.action?pageId=143050283)
+* There were a bunch of docuumented delays in getting data from ERA5-complete, but should be faster for single-level [Why it is much slower downloading from 'reanalysis-era5-complete'?](https://confluence.ecmwf.int/pages/viewpage.action?pageId=143050283)
+* 
