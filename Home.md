@@ -1,1 +1,6 @@
 Welcome to the globsim wiki!
+
+## Development notes
+[Speeding up MERRA data access](https://github.com/geocryology/globsim/wiki/Speeding-up-MERRA-data-access)
+[Speeding up MERRA extrapolation](https://github.com/geocryology/globsim/wiki/Speeding-up-MERRA-interpolates)
+[Speeding up ERA-5 Data access](https://github.com/geocryology/globsim/wiki/Speeding-up-ERA5-data-access)
